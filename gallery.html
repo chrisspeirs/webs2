@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en-gb">
+    <head>
+        <title>Cupar Mutts' Gallery</title>
+		<meta charset="UTF-8">
+		<meta name="description" content="Cupar Mutts doggy day care based in Cupar, Scotland.">
+		<meta name="keywords" content="Cupar Mutts' Gallery | Doggy Day Care | Dog Walkers | Cupar | Scotland">
+		<meta name="author" content="L. Smart | SQA">
+
+        <link type="text/css" rel="stylesheet" href="../css/styles.css" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe.css">
+    </head>
+
+    <body>
+        <div id="wrapper">
+            <div id="top-section">
+                <div class="logo">
+                    <a href="../index.html" title="Home link"></a>
+                </div>
+
+                <div id="main-menu">
+                    <ul>
+                        <li><a href="./services.html" title="Services link">Services</a></li>
+                        <li><a href="./gallery.html" title="Gallery link">Gallery</a></li>
+                        <li><a href="./contact.html" title="Contact link">Contact</a></li>
+                        <li><a href="./news.html" title="News link">News</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="middle-section">
+                <h1>Gallery</h1>
+                <p>The dogs at <span>Cupar Mutts</span> have a great time socialising with their canine <span>friends</span>.
+                    This webpage contains <span>photos</span> of our regular canine residents having <span>fun</span> and <span>socialising</span>.</p>
+                
+                <div class="gallery">
+                    <a href="../graphics/photos/Barney_Tangles_Rosie.jpg" data-pswp-width="800" data-pswp-height="600">
+                        <img alt="Barney the Lab cross, Tangles the Lurcher and Rosie the cairn Terrier" src="../graphics/photos/Barney_Tangles_Rosie.jpg" />
+                    </a>
+                    <a href="../graphics/photos/Barney1.jpg" data-pswp-width="800" data-pswp-height="600">
+                        <img alt="Barney the Lab cross" src="../graphics/photos/Barney1.jpg" />
+                    </a>
+                    <a href="../graphics/photos/Ben_Bailey.jpg" data-pswp-width="800" data-pswp-height="600">
+                        <img alt="Ben the Labrador and Bailey the Collie" src="../graphics/photos/Ben_Bailey.jpg" />
+                    </a>
+                    <a href="../graphics/photos/Jinky.jpg" data-pswp-width="800" data-pswp-height="600">
+                        <img alt="Jinky the Shih Tzu" src="../graphics/photos/Jinky.jpg" class="last" />
+                    </a>
+                    <a href="../graphics/photos/Rosie.jpg" data-pswp-width="800" data-pswp-height="600">
+                        <img alt="Rosie the Cairn Terrier" src="../graphics/photos/Rosie.jpg" />
+                    </a>
+                    <a href="../graphics/photos/Tangles_Barney.jpg" data-pswp-width="800" data-pswp-height="600">
+                        <img alt="Tangles the Lurcher and Barney the Lab cross" src="../graphics/photos/Tangles_Barney.jpg" />
+                    </a>
+                    <a href="../graphics/photos/Barney_Tangles_beach.jpg" data-pswp-width="800" data-pswp-height="600">
+                        <img alt="Barney the Lab cross and Tangles the Lurcher running on the beach" src="../graphics/photos/Barney_Tangles_beach.jpg" />
+                    </a>
+                    <a href="../graphics/photos/Barney_Tangles_tree.jpg" data-pswp-width="800" data-pswp-height="600">
+                        <img alt="Barney the Lab cross and Tangles the Lurcher standing on a fallen tree" src="../graphics/photos/Barney_Tangles_tree.jpg" class="last" />
+                    </a>
+                </div>
+            </div>
+
+            <div id="bottom-section">
+                <div class="accessibility">
+                    <ul>
+                        <li><a href="./accessibility.html" title="Accessibility link">Accessibility</a></li>
+                        <li><a href="./sitemap.html" title="Sitemap link">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="social-media">
+                    <ul>
+                        <li><a href="https://www.instagram.com/CuparMutts" title="Instagram link"></a></li>
+                        <li class="Twitter"><a href="https://www.twitter.com/CuparMutts" title="Twitter link"></a></li>
+                    </ul>
+                </div>
+                <div class="copyright">&copy; Scottish Qualifications Authority</div>
+            </div>
+        </div>
+
+        <script type="module">
+            import PhotoSwipeLightbox from 'https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe-lightbox.esm.min.js';
+            import PhotoSwipe from 'https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe.esm.min.js';
+
+            const lightbox = new PhotoSwipeLightbox({
+                gallery: '.gallery',
+                children: 'a',
+                pswpModule: PhotoSwipe
+            });
+            lightbox.init();
+        </script>
+    </body>
+</html>
